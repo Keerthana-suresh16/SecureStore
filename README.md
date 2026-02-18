@@ -5,4 +5,4 @@ Add, Update, and View Products
 Product Image Upload (Multer Integration)
 Cookie-based Last Visit Tracking
 Middleware-Based Architecture
-RESTful Routing Structure
+
